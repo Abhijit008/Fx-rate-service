@@ -1,4 +1,4 @@
-package com.crewmeister.cmcodingchallenge;
+package com.project.example;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

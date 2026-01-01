@@ -1,13 +1,13 @@
-package com.crewmeister.cmcodingchallenge;
+package com.project.example;
 
 
-import com.crewmeister.cmcodingchallenge.Models.ExchangeRate;
-import com.crewmeister.cmcodingchallenge.Models.HistoricalRates;
-import com.crewmeister.cmcodingchallenge.Repo.ExchangeRateRepo;
-import com.crewmeister.cmcodingchallenge.Repo.HistoricalRatesRepo;
-import com.crewmeister.cmcodingchallenge.Services.FetchHistoricalRatesService;
-import com.crewmeister.cmcodingchallenge.Services.RateFetchService;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.project.example.Models.ExchangeRate;
+import com.project.example.Models.HistoricalRates;
+import com.project.example.Repo.ExchangeRateRepo;
+import com.project.example.Repo.HistoricalRatesRepo;
+import com.project.example.Services.FetchHistoricalRatesService;
+import com.project.example.Services.RateFetchService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
